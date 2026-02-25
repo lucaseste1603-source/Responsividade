@@ -1,0 +1,99 @@
+/* Desktop */
+
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap');
+
+body{
+    background: linear-gradient(#fff, #c7dfc7);
+    height: 100vh;
+}
+
+
+h1{
+    font-family: 'Bungee Shade';
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 0; /*Distancia para o proximo elemento abaixo.*/
+    color: rgb(48, 85, 48);
+}
+
+hr{
+    height: 15px;
+    background: rgb(155, 199, 155);
+}
+
+img{
+    width: 30%;
+}
+
+.imagens{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;  
+}
+
+
+/* Tablet */
+
+@media(min-width:720px) and (max-width:1024px){
+
+h1{
+    font-family: 'Bungee Shade';
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 0; /*Distancia para o proximo elemento abaixo.*/
+    color: rgb(0, 0, 0);
+}
+
+img{
+    width: 20%;
+}
+
+.imagens{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;  
+}
+
+hr{
+    height: 15px;
+    width: 80%;
+    background: rgb(155, 199, 155);
+}
+
+}
+
+
+
+/* Mobile */
+ @media(min-width:320px) and (max-width:720px){
+body{
+    background: linear-gradient(360deg,#fff, #c7dfc7);
+}
+ h1{
+    font-family: 'Bungee Shade';
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 0; /*Distancia para o proximo elemento abaixo.*/
+    color: rgb(11, 61, 128);
+}
+
+hr{
+    height: 8px;
+    width: 80%;
+    background: rgb(155, 199, 155);
+}
+
+img{
+    width: 100%;
+}
+
+.imagens{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;  
+}
+
+ }
